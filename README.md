@@ -2,8 +2,11 @@
 
 My name is Werner Krause Soares.
 
-💻 Python Automation Developer in training
-⚙️ Focused on process automation with Python
+💻 Python Automation Developer
+⚙️ Focused on process automation and productivity tools.
+
+I build automation tools that save time by eliminating repetitive tasks,
+including Excel processing, web automation and desktop utilities.
 
 ## Technologies I'm studying
 
@@ -12,12 +15,6 @@ My name is Werner Krause Soares.
 * Tkinter
 * OpenPyXL
 * PyAutoGUI
-
-## Current Goals
-
-* Build real-world automation projects
-* Work remotely with Python automation
-* Create useful tools for businesses
 
 ## Projects
 
